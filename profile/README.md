@@ -2,7 +2,7 @@
 
 ### AI & Automation Laboratory
 
-Independent research and solution development focused on recurring business problems through AI, automation, industrial data analysis and engineering.
+Independent applied research and development in artificial intelligence, workflow automation and industrial systems.
 
 [Website](https://karaaslanlabs.com) · [LinkedIn](https://www.linkedin.com/company/karaaslanlabs/) · [Contact](mailto:contact@karaaslanlabs.com)
 
@@ -19,7 +19,7 @@ Independent research and solution development focused on recurring business prob
 
 **KL Commander** — an internal research platform exploring controlled computer interaction, modular execution and industrial integration. Currently under private development; industrial capabilities are research objectives, not released features.
 
-Explore our [laboratory and interactive simulations](https://karaaslanlabs.com/en/).
+Explore our [research areas and development status](https://karaaslanlabs.com/en/).
 
 ## Previous research
 
@@ -28,10 +28,10 @@ Explore our [laboratory and interactive simulations](https://karaaslanlabs.com/e
 
 ## Engineering principles
 
-Understand operational problems, evaluate existing tools, build focused pilots, measure outcomes and document limitations. Repeated, validated needs guide further development. We distinguish experimental work from production-ready technology.
+Study operational problems, evaluate existing tools, build reproducible experiments, verify results and document limitations. Our current work is foundational research and development.
 
 ## Open source & collaboration
 
 We value reproducible engineering, responsible contributions and upstream review. Selected founder contributions are documented on [GitHub](https://github.com/karaaslanz#selected-open-source-evidence).
 
-Based in Türkiye. Open to discussions about recurring operational challenges, pilot projects and technical collaboration.
+Based in Türkiye. Open to research and technical exchange.
