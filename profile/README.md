@@ -2,7 +2,7 @@
 
 ### AI & Automation Laboratory
 
-Applied research and development in artificial intelligence, industrial data analysis and workflow automation.
+Independent research and solution development focused on recurring business problems through AI, automation, industrial data analysis and engineering.
 
 [Website](https://karaaslanlabs.com) · [LinkedIn](https://www.linkedin.com/company/karaaslanlabs/) · [Contact](mailto:contact@karaaslanlabs.com)
 
@@ -15,9 +15,9 @@ Applied research and development in artificial intelligence, industrial data ana
 | Industrial data analysis | Energy, downtime and production efficiency |
 | Industrial automation | Simulation, connectivity and exploratory integration |
 
-## Featured development
+## Research platform
 
-**KL Commander** — an evolving AI and automation platform exploring controlled computer interaction, modular execution and industrial integration. Currently under private development; industrial capabilities are research objectives, not released features.
+**KL Commander** — an internal research platform exploring controlled computer interaction, modular execution and industrial integration. Currently under private development; industrial capabilities are research objectives, not released features.
 
 Explore our [laboratory and interactive simulations](https://karaaslanlabs.com/en/).
 
@@ -28,10 +28,10 @@ Explore our [laboratory and interactive simulations](https://karaaslanlabs.com/e
 
 ## Engineering principles
 
-Research real problems, build focused prototypes, validate results, document limitations and iterate. We distinguish experimental work from production-ready technology.
+Understand operational problems, evaluate existing tools, build focused pilots, measure outcomes and document limitations. Repeated, validated needs guide further development. We distinguish experimental work from production-ready technology.
 
 ## Open source & collaboration
 
 We value reproducible engineering, responsible contributions and upstream review. Selected founder contributions are documented on [GitHub](https://github.com/karaaslanz#selected-open-source-evidence).
 
-Based in Türkiye. Open to technical exchange and research collaboration.
+Based in Türkiye. Open to discussions about recurring operational challenges, pilot projects and technical collaboration.
